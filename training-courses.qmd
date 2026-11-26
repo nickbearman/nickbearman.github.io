@@ -19,7 +19,7 @@ My courses are constantly being developed to take advantage of the latest change
 
 |              | Introductory         | Advanced                               |
 |--------------|-----------------------------------|-----------------------|
-| **R** | [Intro to R as a GIS](#introduction-to-spatial-data-using-r-as-a-gis)   *Nov 2026 & May 2027*   | [Advanced R and Spatial Statistics](#advanced-R-as-a-gis-spatial-analysis-and-statistics)   *Dec 2026* |  
+| **R** | [Intro to R as a GIS](#introduction-to-spatial-data-using-r-as-a-gis)   *May 2027*   | [Advanced R and Spatial Statistics](#advanced-R-as-a-gis-spatial-analysis-and-statistics)   *Dec 2026* |  
 | **QGIS**     |  [Intro to QGIS](#introduction-to-qgis-understanding-and-presenting-spatial-data)   *Apr 2027*           | [Advanced QGIS](#advanced-qgis-spatial-analysis) *Dec 2026*    |
 
 If you would like a course run for a group of you, or have any questions, then please do [contact me](index.html) or email [nick\@nickbearman.com](mailto:nick\@nickbearman.com) to discuss your needs and get a quote.
@@ -69,7 +69,7 @@ No previous experience of coding is required, although participants would benefi
 
 <!-- [Tue 18th and Wed 19th Aug 2026, 2pm - 5pm (UK/London), online, InStats](https://instats.org/seminar/introduction-to-spatial-data-and-r-as-a-4) -->
 
-[Tue 17th and Wed 18th Nov 2026, 2pm - 5pm (UK/London), online, PR Stats](https://prstats.org/course/introduction-to-spatial-data-analysis-and-gis-workflows-in-r-irgi01/)
+<!-- [Tue 17th and Wed 18th Nov 2026, 2pm - 5pm (UK/London), online, PR Stats](https://prstats.org/course/introduction-to-spatial-data-analysis-and-gis-workflows-in-r-irgi01/) -->
 
 [Tue 11th and Wed 12th May 2027, 10am – 1pm (UK/London), online, NCRM](https://www.ncrm.ac.uk/training/show.php?article=14922)
 
