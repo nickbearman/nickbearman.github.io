@@ -1,0 +1,33 @@
+---
+title: 'FOSS4G:UK 2026, Leeds - AI or no AI? - and People!'
+author: "Nick Bearman"
+date: "2026-11-30"
+categories: [conference, FOSS4G:UK, in person, open source, train]
+image: "train.jpg"
+---
+
+On 12th and 13th October, I was lucky enough to be able to attend FOSS4G:UK 2026 in Leeds, travelling by train. It was a fantastic conference, and one thing that really made me proud to be involved in the Local Organising Committee was the number of posts on LinkedIn that people shared - all positive reactions and positive write-ups about the day:
+
+- [Jean Joy](https://lnkd.in/p/esumVQgi) "two fantastic days at FOSS4G 2026 in Leeds!"
+- [Gabriella Edghill](https://www.linkedin.com/feed/update/urn:li:activity:7515455068113002498) "Super excited to be at FOSS4G UK 2026 in Leeds"
+- [Eduard Kazakov](https://lnkd.in/p/emTT4fYu) "Capturing some memories and highlights from the first day of FOSS4G:UK" "Meet folks, have fun, learn lots!"
+
+We had 175 attendees and 48 talks and workshops - ranging from the very technical (which I skipped!) to very pragmatic. As ever, AI is a constant theme and one particular line stood out for me from [Fakhar Khalid's keynote presentation](https://talks.osgeo.org/foss4g-uk-2026/talk/WQZVGK/) - "Your next GIS users won't be human". His point was that many of your next GIS users may well be AI agents - and to do this well, they need to be able to understand geography, which currently they don't. His call was to all the Geographers in the room to bring geography back to GIS - to bring in the qualitative elements to what is currently very much a quantitative field of AI.
+
+![](fakhar-khalid-river.jpg)
+
+[Andy Allan](https://talks.osgeo.org/foss4g-uk-2026/talk/KAMESJ/) gave a very interesting presentation about OpenStreetMap and all the data and mechanics behind the scenes. There is a total of 15TB of data in OSM, which grows by about 1TB per year. He also gave a very good explanation of the structure of the data and why things have evolved to be the way they are.
+
+As Chair of OSGeo:UK, I hosted the [AGM](https://talks.osgeo.org/foss4g-uk-2026/talk/YRLEYP/) where we had some great discussions on inclusion and diversity, and the need to highlight we are not just coders - this myth appears to be quite stubborn, and I thought it was a thing of the past, but clearly not. Lots more to do - for more details and/or to get involved, please check out the website. It was also lovely to welcome two new members to the committee - Juan Ginzo and Steve Karmeinsky.
+
+![Networking](networking.jpg)
+
+This conference also gives great opportunities for networking and was a great place to meet new people and catch up with old friends. Together with Barry Rowlingson, I presented a workshop on QGIS and R integration, showing the range of tools to allow you to run R code in QGIS and QGIS functions in R. This is now available online at [https://browlingson.codeberg.page/rqgis2026/](https://browlingson.codeberg.page/rqgis2026/).
+
+![Thanks to [Dennis Bauszus](https://www.linkedin.com/feed/update/urn:li:activity:7515736868240605184/) for this photo](ana-ada-lovelace-day.jpg)
+
+To wrap things up, [Ana Basiri](https://uk.osgeo.org/foss4guk2026/programme/#session/SZGXCS/) from University of Glasgow gave a fascinating keynote on Ctrl+AI: Free and Open Source Software at the Age of AI, opening with the fact that it was Ada Lovelace Day - celebrating the first person to write a computer programme. Her talk was wide ranging, covering the impacts of AI, and she had a great line - "(AI means) Everyone can code! This is great news and terrible news!" She viewed this as a big positive as it allows domain experts to be involved in creating software and tools whereas previously they wouldn't be able to do this - because they don't have the programming skills. Things are changing very rapidly as a result of AI. Both in terms of what we can do, and the policies that different groups are adopting, ranging from embracing AI to banning the use of AI. 
+
+Finally, our next port of call is [FOSS4G 2027](https://2027.foss4g.org/) - the international conference, which is happening in Bristol next year, 23rd to 28th August. This will be a fantastic conference, with up to 1200 people attending from across the globe who are excited about open source geospatial. Come along and be a part of it!
+
+
