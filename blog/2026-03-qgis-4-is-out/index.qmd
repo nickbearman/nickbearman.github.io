@@ -9,6 +9,19 @@ image: "qgis-4-0-norrkoping-header.png"
 ![](qgis-4-0-norrkoping.png)
 
 :::{.callout-important}
+## Update 3rd Dec 2026 - QGIS 4.4.0 is out, but is not the next LTR - yet!
+
+The eagle-eyed of you may have spotted QGIS 4.4.0 is now available at [https://qgis.org/download/](https://qgis.org/download/) under Early Adopter Release. 
+
+It is available, but it is still being tested. It will not become the new LTR until 26th March 2027, when it will be version 4.4.4. This is when I would say it is ready for new users to start using. 
+
+Tim Sutton [wrote a really nice blog post](https://blog.qgis.org/2026/11/04/where-is-qgis-4.4.0/) explaining why QGIS 4.4.0 was delayed and highlighted some of the blocking issues which the QGIS Team have been working hard at resolving. 
+
+This is the amazing thing about QGIS being an open source project - all of the decisions and discussion are done in the open as much as possible, and you can see the progress, and see the discussion on the mailing list Tim links to. If you're interested, check out the links!
+
+:::
+
+:::{.callout-important}
 ## Update 12th Oct 2026 - next LTR will be QGIS 4.4, released 5th March 2027
 
 QGIS 4.2 is now out, but it is not the new LTR version. 

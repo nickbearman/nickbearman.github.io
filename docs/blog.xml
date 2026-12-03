@@ -433,6 +433,22 @@ font-style: inherit;">"/vsizip//vsicurl/http://www.nickbearman.com/files/sthelen
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
+Update 3rd Dec 2026 - QGIS 4.4.0 is out, but is not the next LTR - yet!
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>The eagle-eyed of you may have spotted QGIS 4.4.0 is now available at <a href="https://qgis.org/download/">https://qgis.org/download/</a> under Early Adopter Release.</p>
+<p>It is available, but it is still being tested. It will not become the new LTR until 26th March 2027, when it will be version 4.4.4. This is when I would say it is ready for new users to start using.</p>
+<p>Tim Sutton <a href="https://blog.qgis.org/2026/11/04/where-is-qgis-4.4.0/">wrote a really nice blog post</a> explaining why QGIS 4.4.0 was delayed and highlighted some of the blocking issues which the QGIS Team have been working hard at resolving.</p>
+<p>This is the amazing thing about QGIS being an open source project - all of the decisions and discussion are done in the open as much as possible, and you can see the progress, and see the discussion on the mailing list Tim links to. If you’re interested, check out the links!</p>
+</div>
+</div>
+<div class="callout callout-style-default callout-important callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
 Update 12th Oct 2026 - next LTR will be QGIS 4.4, released 5th March 2027
 </div>
 </div>
