@@ -75,7 +75,7 @@ No previous experience of coding is required, although participants would benefi
 
 <!-- [No dates currently scheduled, please join my mailing list to hear when new dates are confirmed.](mailing-list.html) -->
 
-*You can also access this course in an On-Demand format via [InStats](https://instats.org/seminar/introduction-to-spatial-data-and-r-as-a-5) or [PR Stats](https://prstats.org/course/introduction-to-spatial-data-analysis-and-gis-workflows-in-r-irgi01/).* *This gives you access to training materials, the recordings, and a discussion forum if you have questions, for 30-90 days.*
+*You can also access this course in an On-Demand format via [InStats](https://instats.org/seminar/introduction-to-spatial-data-and-r-as-a-5) or [PR Stats](https://prstats.org/course/introduction-to-spatial-data-analysis-and-gis-workflows-in-r-irgipr/).* *This gives you access to training materials, the recordings, and a discussion forum if you have questions, for 30-90 days.*
 
 *I run this course regularly, so if you would like to attend a live version please [join my mailing list to hear when new dates are confirmed.](mailing-list.html)*
 
